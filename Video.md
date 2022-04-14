@@ -1,1 +1,1 @@
-This Wiki page contains the video of my project working.
+This Wiki page contains the video of my project working. The video first runs through the project in standard portrait mode, then runs the entire project again in landscape. 
